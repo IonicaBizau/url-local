@@ -2,11 +2,11 @@
 
 You can see below the API reference of this module.
 
-### `urlLocal(url)`
+### `urlLocal(url)` <sup><small><kbd>function</kbd></small></sup>
+
 Checks if a given url is a local url or not.
 
 #### Params
-
 - **String** `url`: The local/remote url.
 
 #### Return
